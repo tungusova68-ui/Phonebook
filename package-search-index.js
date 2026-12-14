@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.spbgut.phonebook"},{"l":"ru.spbgut.phonebook.gui"},{"l":"ru.spbgut.phonebook.model"},{"l":"ru.spbgut.phonebook.service"},{"l":"ru.spbgut.phonebook.storage"}];updateSearchResults();
